@@ -1,1 +1,1 @@
-# [Activity](../blob/main/Android/Activity.md)
+*  [Activity](../blob/main/Android/Activity.md)
